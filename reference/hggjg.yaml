@@ -38,11 +38,11 @@ paths:
                   - jgjg
                 properties:
                   hjhdhf:
-                    type: string
+                    $ref: 'stoplight://resources/overrides/mttFWa5JWlg'
                     x-stoplight:
                       id: xg7qnrnpc4tl7
                   jhkhkh:
-                    type: string
+                    $ref: 'https://stoplight.io/api/v1/projects/persistentteams/bhaskar-dl/nodes/models/Customer/Pet.json?mid=43124'
                     x-stoplight:
                       id: dx43hxd9ue8ie
                     description: jgfghjg
