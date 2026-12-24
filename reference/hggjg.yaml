@@ -47,7 +47,7 @@ paths:
                       id: dx43hxd9ue8ie
                     description: jgfghjg
                   jgjg:
-                    type: string
+                    $ref: 'stoplight://resources/overrides/VjxeGEsUbjU'
                     x-stoplight:
                       id: holm2cfz28fr3
         '404':
