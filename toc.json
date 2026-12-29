@@ -1,0 +1,33 @@
+{
+  "collapseTableOfContents": false,
+  "items": [
+    {
+      "type": "item",
+      "title": "kjgfdgsghg",
+      "uri": "/docs/kjgfdgsghg.md"
+    },
+    {
+      "type": "item",
+      "title": "kljhgvhj",
+      "uri": "/docs/kljhgvhj.md"
+    },
+    {
+      "type": "divider",
+      "title": "APIS"
+    },
+    {
+      "type": "item",
+      "title": "hggjg",
+      "uri": "/reference/hggjg.yaml"
+    },
+    {
+      "type": "divider",
+      "title": "Schemas"
+    },
+    {
+      "type": "item",
+      "title": "lkjhghhj",
+      "uri": "/models/lkjhghhj.yaml"
+    }
+  ]
+}
